@@ -62,7 +62,7 @@ Copie um dos modelos em `experiments/templates/` e preencha objetivo, data, equi
 
 ## Sobre as imagens conceituais
 
-As imagens em `assets/concept-art/` são referências históricas. Algumas contêm marcas, nomes e anotações de versões anteriores. Elas não são fotografias de um protótipo construído nem desenhos de engenharia aprovados. Dimensões, componentes e demais anotações continuam sujeitos a confirmação.
+Cinco imagens históricas foram revisadas e catalogadas em `assets/concept-art/`. Os arquivos binários das imagens ainda não estão na árvore Git atual porque a integração de envio disponível aceita apenas arquivos de texto; os originais permanecem no pacote ZIP local do projeto. Algumas artes contêm marcas, nomes e anotações de versões anteriores. Não são fotografias de um protótipo construído nem desenhos de engenharia aprovados. Dimensões, componentes e demais anotações continuam sujeitos a confirmação. Consulte o registro em `assets/concept-art/README.md`.
 
 ## Próximo passo recomendado
 
