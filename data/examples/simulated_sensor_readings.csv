@@ -1,0 +1,6 @@
+timestamp_utc,source,data_status,temperature_c,humidity_percent,pressure_hpa
+2026-12-15T22:16:43+00:00,synthetic_generator,SIMULATED,25.67,31.13,993.75
+2026-12-15T22:16:44+00:00,synthetic_generator,SIMULATED,20.68,63.14,1013.83
+2026-12-15T22:16:45+00:00,synthetic_generator,SIMULATED,28.71,33.91,1001.10
+2026-12-15T22:16:46+00:00,synthetic_generator,SIMULATED,18.36,39.84,1005.27
+2026-12-15T22:16:47+00:00,synthetic_generator,SIMULATED,18.32,38.95,1012.49
