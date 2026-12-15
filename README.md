@@ -257,7 +257,7 @@ It intentionally does not provide propulsion, energetic-material, weaponization,
 
 ## Concept-art references
 
-The files in [`assets/concept-art/`](assets/concept-art/) are historical visual references. Some contain earlier branding, naming and unverified annotations such as dimensions or component examples. They are retained for traceability only and must not be treated as approved specifications, construction drawings, proof of hardware or test evidence. See the [asset register](assets/concept-art/README.md).
+Five historical source images were reviewed and cataloged in [`assets/concept-art/`](assets/concept-art/). Their binary files are not included in the current Git tree because the available upload integration accepts text files only; the local project archive contains the original images. Some source artwork contains earlier branding, naming and unverified annotations such as dimensions or component examples. These references must not be treated as approved specifications, construction drawings, proof of hardware or test evidence. See the [asset register](assets/concept-art/README.md).
 
 ---
 
