@@ -1,5 +1,7 @@
-# Simulation Workspace
+# RPP-1A Computational Simulation Workspace
 
-This directory contains software-only simulation and synthetic-data exercises. The first example is `examples/generate_sensor_data.py`.
+This directory contains software-based simulation and synthetic-data examples for RPP-1A.
 
-The generator creates fictional temperature, humidity and pressure-like values for learning file handling. It does not read a sensor, model a real vehicle, or prove physical behavior. All output rows are labeled `SIMULATED`.
+The initial example, `examples/generate_sensor_data.py`, creates fictional sensor-like values for software and data-handling practice. It does not read physical sensors or represent a validated physical model. All generated records are labeled `SIMULATED`.
+
+See `docs/06-simulation/SIMULATION_PLAN.md` for the computational simulation development plan.

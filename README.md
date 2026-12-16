@@ -1,268 +1,255 @@
-<div align="center">
-  <h1>RPP-1</h1>
-  <h3>ROCKET PROTOTYPE PROJECT</h3>
-  <p><strong>SWEEPS Aerospace Technologies</strong></p>
-  <p><em>Explore. Simulate. Measure. Learn.</em></p>
-  <p>
-    <img alt="Project stage" src="https://img.shields.io/badge/STAGE-Concept%20%26%20Research-245b8f?style=for-the-badge" />
-    <img alt="Focus" src="https://img.shields.io/badge/FOCUS-Experimental%20Learning-387a65?style=for-the-badge" />
-    <img alt="Primary language" src="https://img.shields.io/badge/PYTHON-First%20Examples-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  </p>
-  <p>
-    <a href="README.pt-BR.md">Leia em português</a>
-    &nbsp;•&nbsp;
-    <a href="#getting-started">Getting started</a>
-    &nbsp;•&nbsp;
-    <a href="#documentation-map">Documentation</a>
-  </p>
-</div>
+# RPP-1A — Rocket Project Prototype A
+
+<p align="center">
+  <strong>Software · Simulation · Embedded Systems · AI-based Analysis</strong><br />
+  <em>Model. Build. Measure. Compare.</em>
+</p>
+
+<p align="center">
+  <img alt="Project stage" src="https://img.shields.io/badge/STAGE-Research%20%26%20Development-245b8f?style=for-the-badge" />
+  <img alt="Repository scope" src="https://img.shields.io/badge/SCOPE-RPP--1A%20Only-387a65?style=for-the-badge" />
+  <img alt="Primary language" src="https://img.shields.io/badge/PYTHON-Initial%20Examples-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
+<p align="center">
+  <a href="README.pt-BR.md">Leia em português</a>
+  &nbsp;•&nbsp;
+  <a href="#development-method">Development method</a>
+  &nbsp;•&nbsp;
+  <a href="#repository-map">Repository map</a>
+  &nbsp;•&nbsp;
+  <a href="#getting-started">Getting started</a>
+</p>
 
 ---
 
-> **A learning and research workspace — not an operational vehicle.**
->
-> RPP-1 is a concept-stage experimental technology project. This repository organizes learning material, software examples, synthetic data, research notes and controlled bench-study records. Illustrations and simulations are not evidence of a built prototype, a real flight, or validated aerospace technology.
+> **This repository is exclusively for RPP-1A.** It contains the public software, simulation logic, electronics firmware source as it is developed, and technical documentation for this version. It does not contain the internal code or logic of RPP-1B or RPP-1C.
 
-## The project at a glance
+## Project overview
 
-The **RPP-1 — Rocket Prototype Project** is an experimental laboratory initiative organized by **SWEEPS Aerospace Technologies**. A rocket-shaped concept provides a reference context for studying how software, embedded computing, sensors, data collection and image analysis can be explored as separate, documented learning activities.
+**RPP-1A (Rocket Project Prototype A)** is the first development version of the RPP-1 program. It is an experimental engineering effort focused on the relationship between computational simulation, physical prototyping, electronics, embedded software, data acquisition and AI-based analysis.
 
-The immediate goal is deliberately modest: establish good engineering habits, learn the software fundamentals, generate clearly labeled synthetic data, and build a reliable record of what is known, proposed, tested or still uncertain.
+The central research idea is to develop computational models, build an experimental physical prototype with its electronic systems, and then investigate how measured data can be compared with simulation outputs. Machine learning and deep learning may support the analysis when the amount and quality of experimental data make them appropriate.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🔬 What we are exploring</strong><br />
-      Simulation, sensor-data handling, embedded systems, telemetry concepts, computer vision and experiment documentation.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🧭 How we work</strong><br />
-      Start small, keep experiments controlled, record evidence, and separate ideas from verified results.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>💻 First implementation</strong><br />
-      A Python program that generates fictional sensor-like readings and saves them to a local CSV file.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📚 Learning-first approach</strong><br />
-      Beginner-friendly examples and documentation, with no hardware purchase required to get started.
-    </td>
-  </tr>
-</table>
+The project is organized into three versions:
 
-## Project status
+| Version | Role | Repository policy |
+|---|---|---|
+| **RPP-1A** | Initial technology demonstrator and experimental software/electronics foundation | Public code, simulation logic and documentation are maintained here |
+| **RPP-1B** | Subsequent experimental research version | Internal code and logic are not part of this public repository |
+| **RPP-1C** | Later advanced research version | Internal code and logic are not part of this public repository |
 
-The status labels below are used throughout the documentation so that plans are never mistaken for completed engineering work.
+This repository covers **RPP-1A only**. References to later versions provide program context; they do not disclose their designs or implementation.
 
-| Label | Meaning |
+## Development method
+
+RPP-1A is planned around three connected stages.
+
+### 01 — Computational simulation
+
+Develop algorithms and mathematical/computational models for controlled simulation scenarios.
+
+Planned work:
+- Establish the software structure for simulation modules.
+- Define model assumptions, inputs, outputs and units.
+- Implement and document simulation algorithms.
+- Generate traceable datasets for analysis.
+- Record software versions, parameters and limitations.
+
+### 02 — Physical prototyping and electronics
+
+Develop the experimental physical prototype and the electronic/software infrastructure associated with RPP-1A.
+
+Planned work:
+- Develop the electronics architecture and instrumentation.
+- Program the electronic subsystems and selected microcontrollers.
+- Write and document the RPP-1A firmware.
+- Implement sensor-data acquisition, timestamps, storage and diagnostic records.
+- Integrate hardware and software only after component compatibility and bench procedures have been reviewed.
+
+The repository is intended to include the source code used to program **all RPP-1A electronics** as that firmware is developed and validated. At present, the repository does not claim that the electronics or physical prototype are complete.
+
+### 03 — AI-based analysis and comparison
+
+Investigate methods for comparing computational outputs with measurements collected during physical experiments.
+
+Planned work:
+- Preserve the provenance of simulated and measured datasets.
+- Align comparable variables, units, timestamps and test conditions.
+- Establish basic statistical comparisons and error metrics.
+- Evaluate machine-learning and deep-learning methods when supported by sufficient, representative data.
+- Document model assumptions, evaluation methodology and limitations.
+
+AI is an analysis tool in this stage, not a substitute for experimental evidence. No trained or validated RPP-1A deep-learning model is claimed at this time.
+
+## Current repository status
+
+The repository is an active development workspace. Status labels are used to separate implemented work from plans.
+
+| Status | Meaning |
 |---|---|
-| <img alt="Confirmed" src="https://img.shields.io/badge/CONFIRMED-2e7d5b?style=flat-square" /> | Explicitly established project information or a decision from the project owner. |
-| <img alt="Proposed" src="https://img.shields.io/badge/PROPOSED-356c9a?style=flat-square" /> | An idea or architecture option that still needs evaluation. |
-| <img alt="Under study" src="https://img.shields.io/badge/UNDER%20STUDY-9a762b?style=flat-square" /> | A topic being researched; no final selection has been made. |
-| <img alt="Implemented" src="https://img.shields.io/badge/IMPLEMENTED-387a65?style=flat-square" /> | Code or a resource that exists and has been checked. |
-| <img alt="Pending" src="https://img.shields.io/badge/PENDING%20CONFIRMATION-8b5b72?style=flat-square" /> | Information is incomplete, conflicting or not yet validated. |
+| **Confirmed** | An approved project direction or repository decision |
+| **Proposed** | A planned feature or approach that still needs implementation or review |
+| **Under study** | A topic being researched; no final technical selection has been made |
+| **Implemented** | Code or documentation currently present in the repository |
+| **Verified** | A specific check has been run and its result recorded |
+| **Pending confirmation** | Information or a decision is still missing |
 
-### Current baseline
+### Implemented and verified
 
-- **Confirmed:** RPP-1 is a concept-stage research and learning project organized by SWEEPS Aerospace Technologies.
-- **Implemented:** the Python synthetic sensor-data generator, a sample CSV file and basic automated tests are present in this repository.
-- **Proposed / under study:** embedded computing, sensor categories, local data storage, telemetry options and image-processing experiments.
-- **Pending confirmation:** physical component inventory, final concept dimensions, specific hardware selections, any physical bench setup, and the availability of a virtual laboratory.
+- A Python example that generates fictional sensor-like readings.
+- CSV output with explicit `SIMULATED` and `synthetic_generator` labels.
+- A sample synthetic CSV dataset.
+- Basic automated tests for the data generator.
 
-No physical hardware purchase, physical sensor test, flight test, operational capability or transfer of technology to another product is claimed here.
+### Planned or under study
 
-## Research areas
+- The RPP-1A computational simulation algorithms and models.
+- The physical prototype and its approved electronics architecture.
+- Firmware and software for all RPP-1A electronic subsystems.
+- Instrumentation and experimental data acquisition.
+- A data pipeline for traceable comparison of simulated and measured records.
+- Machine-learning and deep-learning analysis after suitable experimental datasets exist.
 
-| Area | Learning questions |
-|---|---|
-| **Computational simulation** | How can we create controlled scenarios and synthetic data for software exercises? |
-| **Embedded systems** | How do microcontrollers, firmware and peripherals fit into a measurement system? |
-| **Sensors and instrumentation** | What information can sensor categories provide, and how should readings be recorded? |
-| **Telemetry and data** | How can data be timestamped, stored, transferred and checked for quality? |
-| **Computer vision** | How can local images be organized, processed and analyzed responsibly? |
-| **Experiment interfaces** | How can results and observations be made easy to review? |
-| **Technical documentation** | How can decisions, uncertainties, test plans and observations remain traceable? |
-
-## A proposed data workflow
-
-The diagram is a **conceptual learning architecture**. Only the synthetic-data example currently exists; the other modules are study areas, not integrated features.
-
-```mermaid
-flowchart LR
-    A[Simulated data<br/>implemented example] --> B[Collection and formatting<br/>learning area]
-    B --> C[Local CSV / JSON records<br/>basic example]
-    C --> D[Computer-based review<br/>planned]
-    E[Physical sensors<br/>proposed] -. future study .-> B
-    F[Telemetry link<br/>under study] -. future study .-> D
-    G[Local images<br/>future exercises] --> H[Image-processing study<br/>planned]
-    H --> D
-```
-
-A possible future data path is:
-
-**Data source → collection software → local record or communication layer → computer → visualization and analysis.**
-
-This is an architectural hypothesis for learning and must be revised as real requirements and evidence become available.
+The current Python generator is a software/data exercise. Its fictional values are not physical measurements and do not represent a validated physical model.
 
 ## Repository map
 
 ```text
-sweeps-rpp1/
-├── README.md                         # Project introduction (English)
-├── README.pt-BR.md                   # Beginner getting-started guide (Portuguese)
+rpp-1a/
+├── README.md
+├── README.pt-BR.md
 ├── docs/
-│   ├── 01-project-overview/           # Purpose, context and glossary
-│   ├── 02-requirements/               # Scope and status register
-│   ├── 03-system-architecture/        # Conceptual data architecture
-│   ├── 04-hardware/                   # Hardware study and component register
-│   ├── 05-embedded-software/          # Firmware learning path
-│   ├── 06-simulation/                 # Simulation plan
-│   ├── 07-telemetry-and-data/         # Data formats and telemetry concepts
-│   ├── 08-computer-vision/            # Local-image learning plan
-│   ├── 09-testing/                    # Verification notes
-│   ├── 10-decisions-and-risks/        # Open decisions and risk notes
-│   └── 11-roadmap/                    # Learning and development phases
+│   ├── 01-project-overview/
+│   ├── 02-requirements/
+│   ├── 03-system-architecture/
+│   ├── 04-hardware/
+│   ├── 05-embedded-software/
+│   ├── 06-simulation/
+│   ├── 07-telemetry-and-data/
+│   ├── 08-computer-vision/
+│   ├── 09-testing/
+│   ├── 10-decisions-and-risks/
+│   ├── 11-roadmap/
+│   └── 12-ai-analysis/
 ├── simulation/
-│   └── examples/                      # Small runnable simulation examples
-├── embedded/                          # Embedded-systems study area
-├── computer-vision/                   # Image-processing study area
-├── telemetry/                         # Data-transfer study area
+│   └── examples/
+├── embedded/
+├── telemetry/
+├── computer-vision/
 ├── data/
-│   ├── examples/                      # Tracked, clearly labeled sample data
-│   └── generated/                     # Local generated files (ignored by Git)
+│   ├── examples/
+│   └── generated/
 ├── experiments/
-│   └── templates/                     # Reusable experiment records
+│   └── templates/
 ├── assets/
-│   └── concept-art/                   # Historical concept references only
-└── tests/                             # Basic automated tests
+└── tests/
 ```
 
-Directories that do not yet contain an implementation include a short note describing their intended purpose. Generated local data is excluded from version control by `.gitignore`.
+Directories reserved for future work are not evidence that a feature has already been implemented.
 
 ## Getting started
 
-### 1. Requirements
+### Requirements
 
-- Python **3.10 or later**.
-- Git (optional, if you want to clone and manage your own copy).
-- No physical hardware, paid service or third-party Python package is required for the first example.
+- Python 3.10 or later.
+- Git (optional, for cloning and version control).
+- No physical hardware or third-party Python package is required for the initial example.
 
-### 2. Get the project
+### Clone the repository
 
-Clone the repository:
+The repository URL currently in use is:
 
 ```bash
 git clone https://github.com/eliabedasilvasantos/sweeps-rpp1.git
 cd sweeps-rpp1
 ```
 
-Or use **Code → Download ZIP** on GitHub and extract the files.
-
-### 3. Run the synthetic sensor-data example
-
-From the repository root:
+### Run the synthetic-data example
 
 ```bash
 python simulation/examples/generate_sensor_data.py
 ```
 
-The program writes a CSV file to:
+By default, the program creates:
 
 ```text
 data/generated/sensor_readings.csv
 ```
 
-To choose the number of records and make the random values repeatable:
+Generate five repeatable records:
 
 ```bash
 python simulation/examples/generate_sensor_data.py --count 5 --seed 42
 ```
 
-To choose a different output path:
+Choose a different output path:
 
 ```bash
 python simulation/examples/generate_sensor_data.py --count 5 --interval 2 --output data/generated/my_readings.csv
 ```
 
-The `--interval` option changes the timestamps between records; the script does not wait between samples. Relative output paths are resolved from the repository root.
+The interval changes the timestamps between generated records; the script does not wait between samples.
 
-### 4. Run the tests
-
-The test suite uses Python's built-in `unittest` module:
+### Run the tests
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-### Example data fields
+### Synthetic data fields
 
-| Field | Description |
+| Field | Meaning |
 |---|---|
-| `timestamp_utc` | Synthetic sample timestamp in UTC. |
-| `source` | Origin label: `synthetic_generator`. |
-| `data_status` | Always `SIMULATED` for this example. |
-| `temperature_c` | Fictional temperature-like value. |
-| `humidity_percent` | Fictional humidity-like value. |
-| `pressure_hpa` | Fictional pressure-like value. |
+| `timestamp_utc` | Synthetic sample timestamp in UTC |
+| `source` | Data origin; currently `synthetic_generator` |
+| `data_status` | Origin classification; currently `SIMULATED` |
+| `temperature_c` | Fictional temperature-like value |
+| `humidity_percent` | Fictional humidity-like value |
+| `pressure_hpa` | Fictional pressure-like value |
 
-> **Data integrity:** these values are randomly generated for programming practice. They are not physical measurements, calibration values, environmental records or evidence of real-world performance.
+These values are generated for software exercises. They are not readings from physical sensors, calibration data or experimental results.
 
-## Documentation guide
+## Documentation
 
-| Start here | What you will find |
+| Document | Purpose |
 |---|---|
-| [Project overview](docs/01-project-overview/PROJECT_OVERVIEW.md) | Project purpose, scope, learning environments and boundaries. |
-| [Glossary](docs/01-project-overview/GLOSSARY.md) | Beginner-friendly explanations of technical terms. |
-| [Scope and status](docs/02-requirements/SCOPE_AND_STATUS.md) | Confirmed, proposed, under-study and pending items. |
-| [System architecture](docs/03-system-architecture/SYSTEM_ARCHITECTURE.md) | Conceptual modules and data flow. |
-| [Hardware register](docs/04-hardware/HARDWARE_REGISTER.md) | Candidate component categories and open questions. |
-| [Firmware study](docs/05-embedded-software/FIRMWARE_STUDY.md) | An introductory path for embedded software. |
-| [Simulation plan](docs/06-simulation/SIMULATION_PLAN.md) | What simulations can and cannot demonstrate. |
-| [Telemetry and data](docs/07-telemetry-and-data/DATA_FORMAT.md) | Data structure, timestamps and simulated-vs-real labeling. |
-| [Computer vision plan](docs/08-computer-vision/VISION_PLAN.md) | Introductory local-image experiments. |
-| [Initial verification](docs/09-testing/INITIAL_VERIFICATION.md) | Checks actually performed on the first example. |
-| [Decision log](docs/10-decisions-and-risks/DECISION_LOG.md) | Unresolved decisions and traceability notes. |
-| [Roadmap](docs/11-roadmap/ROADMAP.md) | Suggested phases, prerequisites and completion criteria. |
-| [Experiment templates](experiments/templates/) | Reusable records for plans, bench tests and observations. |
-
-## Roadmap
-
-The roadmap is learning-oriented. It does not assign delivery dates or imply that a later phase has started.
-
-1. **Organize and learn** — understand the repository, Python basics, files and version control.
-2. **Build the virtual baseline** — generate synthetic data, record it and learn to inspect it.
-3. **Study a bench setup** — research individual components and their documentation before any purchase or connection.
-4. **Explore data integration** — study sensor reading formats, timestamps, storage and communication concepts.
-5. **Explore computer vision** — use local sample images for introductory processing exercises.
-6. **Review the evidence** — document what worked, limitations, open questions and sensible next steps.
-
-See the [detailed roadmap](docs/11-roadmap/ROADMAP.md) for prerequisites and completion criteria.
+| [Project overview](docs/01-project-overview/PROJECT_OVERVIEW.md) | RPP-1A purpose, boundaries and version policy |
+| [Glossary](docs/01-project-overview/GLOSSARY.md) | Technical terms |
+| [Scope and status](docs/02-requirements/SCOPE_AND_STATUS.md) | Confirmed, proposed and implemented items |
+| [System architecture](docs/03-system-architecture/SYSTEM_ARCHITECTURE.md) | Conceptual software and data architecture |
+| [Hardware register](docs/04-hardware/HARDWARE_REGISTER.md) | Candidate component categories and open questions |
+| [Firmware study](docs/05-embedded-software/FIRMWARE_STUDY.md) | Embedded software and electronics firmware plan |
+| [Simulation plan](docs/06-simulation/SIMULATION_PLAN.md) | Computational simulation development |
+| [Data format](docs/07-telemetry-and-data/DATA_FORMAT.md) | Provenance, timestamps and simulated/measured data |
+| [Computer vision plan](docs/08-computer-vision/VISION_PLAN.md) | Offline image-processing study |
+| [Initial verification](docs/09-testing/INITIAL_VERIFICATION.md) | Checks actually performed |
+| [Decision log](docs/10-decisions-and-risks/DECISION_LOG.md) | Decisions, pending items and risks |
+| [Roadmap](docs/11-roadmap/ROADMAP.md) | Development sequence and completion criteria |
+| [AI analysis plan](docs/12-ai-analysis/AI_ANALYSIS_PLAN.md) | Comparison of simulation and experimental data |
 
 ## Engineering principles
 
-- **Evidence before claims.** A concept drawing is not a validated engineering drawing; a simulation is not a physical test.
-- **Label data honestly.** Synthetic readings must remain clearly marked as `SIMULATED`.
-- **Keep decisions traceable.** Record the reason, evidence and status of important changes.
-- **Start with small experiments.** Prefer simple, reproducible exercises over unnecessary tooling.
-- **Separate learning modules.** Simulation, embedded systems, telemetry and image processing can be studied independently.
-- **Protect project information.** Never commit passwords, tokens, API keys, private personal data or other secrets.
+- **Evidence before claims:** a plan, diagram or simulation is not a physical test.
+- **Traceable data:** every dataset must identify its source, status, units and relevant conditions.
+- **Reproducibility:** record software versions, parameters, assumptions and outputs.
+- **Incremental implementation:** build and verify one module at a time.
+- **Separation of versions:** this repository contains RPP-1A public materials only.
+- **Security:** never commit passwords, API keys, tokens, private personal information or other secrets.
 
 ## Scope and safety boundaries
 
-This repository is limited to research organization, beginner programming, synthetic sensor-like data, general sensor studies, non-flight software exercises, local image-processing learning and controlled bench-study documentation.
+This repository covers software development, computational simulation, general instrumentation and data handling, electronics firmware for controlled bench experiments, and analysis of experimental datasets.
 
-It intentionally does not provide propulsion, energetic-material, weaponization, rocket-guidance, flight-control or operational launch/flight instructions. It does not claim an operational rocket, a flight-ready system or validated aerospace capability. Physical component selection and any future bench activity require independent review of electrical compatibility, power, interfaces and appropriate safety controls.
+It does not provide propulsion, energetic-material, weaponization, guidance, flight-control or operational launch/flight instructions. No operational vehicle, flight-ready system or validated aerospace capability is claimed.
 
-## Concept-art references
+## Public availability and reuse
 
-Five historical source images were reviewed and cataloged in [`assets/concept-art/`](assets/concept-art/). Their binary files are not included in the current Git tree because the available upload integration accepts text files only; the local project archive contains the original images. Some source artwork contains earlier branding, naming and unverified annotations such as dimensions or component examples. These references must not be treated as approved specifications, construction drawings, proof of hardware or test evidence. See the [asset register](assets/concept-art/README.md).
+The RPP-1A repository is publicly accessible and is intended to document the RPP-1A code and development logic. A formal reuse license must be selected and added before third parties assume that the code may be redistributed or incorporated into other projects. Public visibility alone does not grant those permissions.
 
 ---
 
-<div align="center">
-  <strong>SWEEPS Aerospace Technologies</strong><br />
-  <sub>RPP-1 · Experimental research, engineering practice and learning</sub><br />
-  <sub>Built around curiosity. Documented around evidence.</sub>
-</div>
+<p align="center">
+  <strong>RPP-1A — Rocket Project Prototype A</strong><br />
+  <em>Model. Build. Measure. Compare.</em>
+</p>

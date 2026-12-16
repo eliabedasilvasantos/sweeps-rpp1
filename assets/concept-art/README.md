@@ -1,23 +1,14 @@
-# Historical RPP-1 Concept Artwork
+# RPP-1A Concept Artwork Register
 
-Five historical concept images were reviewed while preparing this repository. They include an earlier Echelon Starlance mark and annotations that have not been independently verified.
+This folder is reserved for visual references associated with RPP-1A.
 
-## Asset transfer status
+Concept artwork must be treated as illustrative material only. It is not a validated engineering drawing, procurement list, hardware specification, photograph of a completed prototype or evidence of a test.
 
-The source PNG files are present in the locally prepared project archive, but the current GitHub file-writing integration used for this upload only supports UTF-8 text content. The binary images therefore have **not** been committed to this repository yet.
+When adding an asset, record:
+- filename and source;
+- creation date or source date, if known;
+- whether it is conceptual or based on verified measurements;
+- any unverified annotations;
+- usage rights or license, where applicable.
 
-| Original library filename | Intended repository filename | Treatment |
-|---|---|---|
-| `Protótipo de Foguete RPP-1 Anotado.png` | `annotated_prototype_reference.png` | Concept illustration only |
-| `Pôster Técnico do Foguete RPP-1.png` | `technical_poster_reference.png` | Concept poster only |
-| `Infográfico Técnico do Foguete RPP-1.png` | `technical_infographic_vehicle_reference.png` | Concept infographic only |
-| `Blueprint do Veículo RPP-1.png` | `blueprint_reference.png` | Historical concept drawing; not a validated engineering blueprint |
-| `Infográfico Técnico do Protótipo RPP-1.png` | `technical_infographic_prototype_reference.png` | Concept infographic only |
-
-## Important caveats
-
-- The images include an earlier Echelon Starlance mark, while the current repository identity is SWEEPS Aerospace Technologies. The original artwork should be preserved without silently changing its labels.
-- One image uses the wording “Remote Payload Platform – v1.0”; the current project name in this repository is “Rocket Prototype Project”.
-- Visual annotations include dimensions and component references that have not been independently confirmed. They must not be treated as final requirements, a bill of materials, performance statements or evidence of hardware purchase/testing.
-- Renders and drawings are not photographs of a built prototype.
-- No manufacturing, propulsion, guidance or flight-control instructions are provided by these assets' presence in the project.
+Do not use concept images to infer dimensions, component selections or performance characteristics that have not been independently confirmed.

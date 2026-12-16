@@ -1,5 +1,5 @@
-# Experiment Records
+# RPP-1A Experiment Records
 
-Use the templates in `templates/` to document software-only experiments, simulation outputs and future reviewed bench observations.
+Use the templates in `templates/` to document software experiments, computational simulation runs, data-analysis results and future reviewed bench observations.
 
-Do not fill in expected results as if they were observed. Use `planned`, `in progress` or `completed` only when the status is accurate.
+Keep planned, in-progress and completed work distinct. Do not fill expected results in as if they were observed. Identify all datasets as simulated or experimentally measured and preserve their source information.

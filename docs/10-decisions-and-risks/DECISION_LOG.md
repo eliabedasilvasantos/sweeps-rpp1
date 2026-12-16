@@ -1,44 +1,44 @@
-# Decisions, Open Questions and Risks
+# RPP-1A Decisions, Open Questions and Risks
 
 ## Baseline decisions
 
-| ID | Decision / observation | Status | Source |
-|---|---|---|---|
-| D-001 | Use the project name “RPP-1 — Rocket Prototype Project” in this repository | Confirmed for repository baseline | Current project brief |
-| D-002 | Use “SWEEPS Aerospace Technologies” as the organization label | Confirmed for repository baseline | Current project brief |
-| D-003 | Make the repository public and use `main` as the main branch | Confirmed configuration; repository creation still pending | Owner-approved updated direction |
-| D-004 | Use English as the primary documentation language and provide a Portuguese getting-started guide | Confirmed configuration | Owner-approved repository setup |
-| D-005 | Begin with Python synthetic data and standard-library dependencies | Implemented in initial example | Prepared code and verification record |
-| D-006 | Retain earlier images as historical concept art, not validated technical drawings | Confirmed documentation treatment | Project library image references |
+| ID | Decision / observation | Status |
+|---|---|---|
+| D-001 | The repository project identity is RPP-1A — Rocket Project Prototype A | Confirmed |
+| D-002 | The broader program contains three versions: RPP-1A, RPP-1B and RPP-1C | Confirmed |
+| D-003 | This public repository is limited to RPP-1A | Confirmed |
+| D-004 | RPP-1A source code, simulation logic, electronics firmware as developed and technical documentation are intended to be public here | Confirmed |
+| D-005 | Internal code and logic for RPP-1B and RPP-1C are not included in this repository | Confirmed |
+| D-006 | Begin with the existing Python synthetic-data example and standard-library dependencies | Implemented |
+| D-007 | Clearly label synthetic data and distinguish it from experimental measurements | Confirmed |
+| D-008 | Document only implementation and tests supported by repository evidence | Confirmed |
 
-## Pending confirmations
+## Pending technical decisions
 
-| ID | Question | Why it matters | Current evidence |
-|---|---|---|---|
-| P-001 | Is the official expansion “Rocket Prototype Project”? | Earlier blueprint uses “Remote Payload Platform – v1.0” | Current brief says Rocket Prototype Project; blueprint differs |
-| P-002 | Should the SWEEPS identity replace all prior Echelon Starlance marks in future artwork? | Keeps project ownership and documents consistent | Older images display Echelon Starlance |
-| P-003 | Is the concept length 1.05 m or a range of 1.05–1.20 m? | Earlier visuals differ | Blueprint versus other visual references |
-| P-004 | Is 65 mm still only a concept dimension? | Avoid treating drawing annotations as final dimensions | Visual references only |
-| P-005 | Has any component been purchased? If so, which model and quantity? | Needed for a truthful inventory | No purchase evidence located |
-| P-006 | Is ESP32-S3 selected or only a candidate? | Drives firmware/tooling research | Appears in concept art and current brief as a study platform |
-| P-007 | Is an infrared thermal sensor part of the initial scope? | Avoids unnecessary cost and complexity | Current brief says “if confirmed” |
-| P-008 | Does a virtual lab or dashboard already exist elsewhere? | Avoids duplicate work | Not located in available files |
-| P-009 | Are there a full textual dossier or technical manual not yet added to the Library? | Could contain higher-confidence requirements | Not located in searched materials |
-
-## Source conflicts and caveats
-
-- Earlier concept images show an Echelon Starlance identity; the current brief specifies SWEEPS Aerospace Technologies.
-- A blueprint uses “Remote Payload Platform – v1.0”; current instructions use “Rocket Prototype Project.”
-- One drawing shows approximately 1.05 m length; other graphics show a range around 1.05–1.20 m. A diameter of 65 mm also appears in the concept graphics. Neither dimension is confirmed as final.
-- Some artwork displays mass, payload, range, structural and component annotations. These figures are unverified visual annotations and are excluded from this repository's approved specifications.
-- The available visual assets do not prove that any illustrated component was purchased, installed or tested.
+| ID | Question | Why it matters |
+|---|---|---|
+| P-001 | Which computational models and variables will be prioritized? | Defines the first simulation modules and validation criteria |
+| P-002 | Which exact electronics components will be selected for RPP-1A? | Required before firmware interfaces and bench procedures can be finalized |
+| P-003 | Which microcontroller board and firmware framework will be used? | Determines toolchain, drivers and code organization |
+| P-004 | What is the approved physical prototype scope and which measurements are required? | Establishes the experimental data plan |
+| P-005 | What data schema will align simulation outputs and measured records? | Essential for meaningful comparison |
+| P-006 | Which statistical baselines and error metrics will be used before ML/DL? | Prevents unnecessary complexity and unsupported AI claims |
+| P-007 | Will the available dataset justify machine-learning or deep-learning methods? | ML/DL suitability depends on data quantity, quality and representativeness |
+| P-008 | Which public code license, if any, should be applied to RPP-1A? | Public visibility alone does not grant reuse rights |
 
 ## Risk register
 
 | Risk | Why it matters | Initial treatment |
 |---|---|---|
-| Concept art mistaken for engineering documentation | Could create false confidence about dimensions or component status | Label assets as concept art and cite their source names |
-| Simulated data mistaken for real measurements | Would invalidate analysis | Explicit `SIMULATED` status and source fields |
-| Hardware selected before compatibility review | Could cause damage or unsafe bench conditions | Do not publish wiring or procurement instructions until exact parts are confirmed and reviewed |
-| Scope grows too quickly | Difficult for a beginner to finish useful work | Prioritize Python, file formats and one experiment at a time |
-| Historical names conflict | Confuses ownership and project identity | Preserve original artwork; use current approved identity in new documents |
+| Planned features mistaken for completed work | Misrepresents project maturity | Maintain status labels and verification records |
+| Synthetic data mistaken for experimental measurements | Invalidates analysis and public claims | Keep source and `SIMULATED` labels explicit |
+| Incompatible data compared | Produces misleading model conclusions | Align variables, units, conditions and time bases |
+| Hardware selected before compatibility review | Could cause unsafe or unreliable bench work | Confirm exact parts and review official documentation before integration |
+| AI applied before enough data exists | Can produce overfitted or meaningless results | Establish simple statistical baselines and dataset criteria first |
+| Scope expands too quickly | Makes milestones difficult to verify | Develop one documented module at a time |
+| RPP-1A and later versions become mixed | Risks disclosing material outside the public scope | Keep this repository strictly limited to RPP-1A |
+| Public code reused without clear terms | Creates uncertainty about permissions | Select and add a suitable license before inviting reuse |
+
+## Change control
+
+When a decision changes, record its date, reason, evidence, affected files and verification needed. Do not silently replace historical facts or claim that a proposed choice has been approved.

@@ -1,24 +1,24 @@
-# Computer Vision and AI Study Plan
+# RPP-1A Data Analysis and Computer Vision Study
 
-**Status:** planned learning area. No RPP-1 model is trained, deployed, validated or embedded.
+**Status:** planned research area. No RPP-1A computer-vision or deep-learning model is currently trained, deployed or validated.
 
-## Initial path
+## Role within RPP-1A
 
-1. Start with local images already available on the computer or clearly licensed sample images.
-2. Record each image's origin and any license or usage conditions.
-3. Learn basic image properties: dimensions, color channels and file formats.
-4. Perform simple offline operations such as loading, resizing, cropping and displaying an image.
-5. Only after those basics, evaluate an existing computer-vision model on suitable data and document its limitations.
-6. Compare computer-side processing with the feasibility of a future embedded approach only after requirements are known.
+The main AI-related research direction is to investigate analysis methods that can compare computational simulation outputs with measurements from controlled physical experiments. Computer vision may be studied as a separate software capability only if it supports a defined project need.
 
-## Data and evidence
+## Initial learning path
 
-A processed image is not automatically a validated result. Record the source image, software/library version, parameters, output and limitations. Do not claim that a model is trained or accurate without a documented dataset and evaluation process.
+1. Learn to organize and inspect local datasets.
+2. Document the source and usage rights of any image data.
+3. Establish reproducible preprocessing steps.
+4. Evaluate a defined analysis task using suitable data.
+5. Record the dataset, software/library versions, parameters, outputs and limitations.
+6. Avoid claiming model performance without a documented evaluation.
 
-## Hardware considerations
+## AI and evidence
 
-The ESP32-S3 is a microcontroller-based system-on-chip. Image processing or AI may need an external computer or other compute hardware depending on model size, memory, speed and power requirements. No decision about onboard processing has been made.
+A processed image or model output is not automatically a validated result. Any future ML/DL method must have a clearly defined task, representative data, baseline comparisons, evaluation metrics and limitations.
 
 ## Scope boundary
 
-This section concerns offline educational image processing and analysis. It does not define a real-time targeting, tracking, guidance or flight-control system.
+This document concerns offline data and image analysis for research. It does not define targeting, tracking for weapon use, guidance or flight-control systems.

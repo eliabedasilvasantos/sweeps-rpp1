@@ -1,5 +1,7 @@
-# Embedded Systems Study Area
+# RPP-1A Embedded Systems and Electronics Firmware
 
-Reserved for beginner-friendly embedded-software notes and, later, reviewed bench examples for a confirmed development board.
+This directory is reserved for source code and firmware used to program RPP-1A electronic subsystems as those components are selected, developed and verified.
 
-**Current status:** no RPP-1 firmware or physical board integration is included. ESP32-S3 is a proposed study platform, not a confirmed purchase. Start with `docs/05-embedded-software/FIRMWARE_STUDY.md`.
+**Current status:** no complete RPP-1A firmware set or physical electronics integration is included yet. Every future module must identify its target hardware, framework, dependencies, build process, interfaces, tests and limitations.
+
+See `docs/05-embedded-software/FIRMWARE_STUDY.md` before adding firmware.

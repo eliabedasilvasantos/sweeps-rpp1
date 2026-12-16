@@ -1,35 +1,50 @@
-# Embedded Software Study
+# RPP-1A Embedded Software and Electronics Firmware
 
-**Status:** study plan only. No RPP-1 firmware is currently included.
+**Status:** development plan. No complete RPP-1A electronics firmware set is currently included in this repository.
 
-## Possible responsibilities of future bench firmware
+## Repository objective
 
-- read selected sensors in a controlled bench exercise;
-- attach timestamps or sequence identifiers to readings;
-- record basic device and read-error status;
-- format data for a local record or a separately reviewed communication experiment;
-- handle limited memory and power in a documented way;
-- expose simple diagnostic output for learning and troubleshooting.
+As the RPP-1A electronics are defined and implemented, this repository is intended to contain the source code used to program all electronic subsystems within the approved project scope. Each firmware component must be documented and versioned.
 
-These are study objectives, not implemented functions. This repository baseline does not implement flight software, guidance or vehicle control.
+## Planned software responsibilities
 
-## Beginner tool options
+Depending on the electronic components eventually selected and verified, firmware work may include:
+- basic device initialization and diagnostics;
+- reading compatible bench sensors;
+- attaching timestamps or sequence identifiers to records;
+- recording data quality and read-error status;
+- formatting measurements for local storage or reviewed data transfer;
+- reporting firmware version and configuration;
+- handling errors in a predictable and documented way.
 
-**Arduino-ESP32** is a reasonable first learning route if an ESP32-S3 board is eventually confirmed. Espressif's current documentation lists ESP32-S3 as supported and provides an Arduino IDE installation path through the Boards Manager. Read the official guide before installing: <https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html> and <https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html>.
+These are planned responsibilities, not implemented features. No flight software, guidance or vehicle-control functionality is included.
 
-**ESP-IDF** is Espressif's more direct development framework and a good later study route. It introduces a toolchain and build tools such as CMake and Ninja. The stable ESP32-S3 getting-started guide is: <https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/index.html>.
+## Firmware documentation requirements
 
-No toolchain installation is required for the Python example in this repository. Do not install embedded tools until the exact board is identified and its official board documentation has been checked.
+Each future firmware module should document:
+- target board and exact hardware revision;
+- development framework and version;
+- compiler/toolchain version;
+- dependencies and licenses;
+- supported interfaces and assumptions;
+- build and flash prerequisites;
+- test method and observed result;
+- known limitations and unresolved issues.
 
-## Suggested learning sequence
+Do not publish pin mappings, electrical connections or configuration assumptions until the exact hardware has been selected and compatibility has been reviewed.
 
-1. Learn variables, functions, conditions and loops in Python.
-2. Learn the difference between a computer program and firmware running on a microcontroller.
-3. Review the selected board's official pinout and electrical documentation when a board is confirmed.
-4. Run a vendor-supported basic diagnostic example on a bench board.
-5. Study one sensor interface at a time using its datasheet and compatible examples.
-6. Record all observations in an experiment template.
+## Suggested development practices
 
-## Important distinction
+1. Keep hardware-independent logic separate from device-specific drivers.
+2. Use clear interfaces and small modules.
+3. Check input ranges and error states.
+4. Keep diagnostic logs useful but free of secrets and personal data.
+5. Record firmware versions in experiment datasets.
+6. Test modules in a controlled bench environment before integration.
+7. Never infer physical-system behavior from a firmware unit test.
 
-The ESP32-S3 is a microcontroller-based system-on-chip. It is suitable for many embedded tasks, but image processing and AI may require an external computer or another device depending on the model, memory, compute needs and latency requirements. No onboard AI capability is assumed here.
+## Toolchain selection
+
+The firmware framework has not been finalized. Select it only after the target development board is confirmed. Consult the board and framework's official documentation rather than relying on unverified pinouts or copied configuration snippets.
+
+The existing Python example can run without an embedded toolchain or physical hardware.

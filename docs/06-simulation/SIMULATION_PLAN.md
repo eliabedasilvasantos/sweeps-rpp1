@@ -1,35 +1,35 @@
-# Simulation Plan
+# RPP-1A Computational Simulation Plan
 
-**Initial status:** a small synthetic-data generator is implemented. No physical model or flight simulation is included.
+**Status:** initial synthetic-data generator implemented. The project's computational models and simulation algorithms remain under development. This document does not claim a validated physical model.
 
-## Initial learning goals
+## Objective
 
-- generate fictional sensor-like values;
-- mark every record as simulated;
-- attach a timestamp and source label;
-- save records in CSV or JSON;
-- inspect the file with a text editor or spreadsheet application;
-- learn how missing values and read errors could be represented in a future exercise;
-- create a basic local chart only when it adds learning value.
+Establish a reproducible software foundation for computational simulations related to the RPP-1A research scope. Each model must make its assumptions, inputs, outputs, units and limitations explicit.
 
-## What simulation can help with
+## Planned development activities
 
-A software-only exercise can check file formats, parsing, data labeling, basic program flow and some error-handling behavior. Synthetic datasets can help a beginner understand how records move through a program.
+- Define the purpose and boundaries of each simulation.
+- Document mathematical assumptions and model inputs.
+- Separate model logic from visualization and data-export code.
+- Create repeatable software test cases.
+- Record parameters, software versions and generated outputs.
+- Label synthetic datasets and preserve their provenance.
+- Prepare outputs for later comparison with compatible experimental measurements.
 
-## What simulation cannot demonstrate
+## Initial repository example
 
-Synthetic values do not prove that a sensor is accurate, that hardware is electrically compatible, that wireless communication works, that a physical structure is safe, or that a real system will behave in the same way. A generated CSV is not a real telemetry log. A visual render is not a photograph of a built prototype.
+Run `simulation/examples/generate_sensor_data.py`. It creates fictional sensor-like values and writes them to CSV under `data/generated/`. This is a software exercise, not a physical simulation model or a measurement from hardware.
 
-## First example
+See the main README for run instructions and `docs/09-testing/INITIAL_VERIFICATION.md` for the checks performed.
 
-Run `simulation/examples/generate_sensor_data.py`. It uses Python's standard library and writes a CSV file under `data/generated/` by default. See the main README for commands and `docs/09-testing/INITIAL_VERIFICATION.md` for the exact checks performed.
+## Simulation and experimental comparison
 
-## Future exercises (not implemented)
+A future comparison should only use data with clearly defined variables, units, timestamps, conditions and sources. Statistical baselines and error analysis should be established before investigating more complex ML/DL methods.
 
-- define a documented JSON record structure;
-- simulate missing readings and parse errors as software test cases;
-- inspect record counts and timestamps;
-- compare two synthetic datasets;
-- create a simple local visualization after the data workflow is understood.
+## What simulation can and cannot establish
 
-All scenarios must remain clearly synthetic and limited to software/data learning. No propulsion, guidance or flight-control simulation is part of this plan.
+A computational model can help investigate documented assumptions and software behavior. It cannot independently prove that a physical prototype is accurate, safe or behaves identically to the model. Visualizations and generated datasets must not be presented as physical test evidence.
+
+## Scope boundary
+
+This plan covers computational modeling, software testing and analysis for controlled research. It does not define propulsion, guidance, flight-control or operational flight simulations.

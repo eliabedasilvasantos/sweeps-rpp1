@@ -1,4 +1,4 @@
-"""Small tests for the RPP-1 synthetic sensor-data example."""
+"""Small tests for the RPP-1A synthetic sensor-data example."""
 
 import csv
 import subprocess

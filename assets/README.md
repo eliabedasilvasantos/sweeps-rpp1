@@ -1,3 +1,5 @@
-# Assets
+# RPP-1A Assets
 
-This directory stores project reference material. The files are not automatically engineering specifications or proof of an implemented system. Check each asset's status and original source before relying on it.
+This directory stores reference material for RPP-1A. An image, illustration or diagram is not automatically an engineering specification or evidence of an implemented system.
+
+Check each asset's status, source and limitations before using it in technical decisions.

@@ -1,5 +1,5 @@
-# Computer Vision Study Area
+# RPP-1A Data Analysis and Computer Vision Study Area
 
-Reserved for offline image-processing examples, source-image notes and evaluation records.
+Reserved for offline image-processing examples, dataset notes and evaluation records that support an explicitly defined RPP-1A research question.
 
-**Current status:** no RPP-1 computer-vision model is trained, validated or deployed. Begin with local or licensed sample images and read `docs/08-computer-vision/VISION_PLAN.md`.
+**Current status:** no RPP-1A computer-vision or deep-learning model is trained, validated or deployed. Start with local or appropriately licensed sample data and document its source and limitations.

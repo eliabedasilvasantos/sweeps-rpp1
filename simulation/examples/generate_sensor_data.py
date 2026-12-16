@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate clearly labeled, fictional sensor-like data for RPP-1 learning.
+"""Generate clearly labeled, fictional sensor-like data for RPP-1A.
 
-This program does not connect to hardware and does not model real vehicle behavior.
-It uses only Python's standard library.
+This program does not connect to hardware and does not model real physical-system
+behavior. It uses only Python's standard library.
 """
 
 from __future__ import annotations
@@ -26,8 +26,12 @@ FIELDNAMES = [
 ]
 
 
-def build_reading(sample_index: int, start_time: datetime, rng: random.Random,
-                  interval_seconds: int) -> dict[str, str]:
+def build_reading(
+    sample_index: int,
+    start_time: datetime,
+    rng: random.Random,
+    interval_seconds: int,
+) -> dict[str, str]:
     """Build one fictional reading with an explicit simulated-data label."""
     sample_time = start_time + timedelta(seconds=sample_index * interval_seconds)
     return {
@@ -42,22 +46,30 @@ def build_reading(sample_index: int, start_time: datetime, rng: random.Random,
 
 def parse_arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Generate fictional RPP-1 sensor-like readings (SIMULATED only)."
+        description="Generate fictional RPP-1A sensor-like readings (SIMULATED only)."
     )
     parser.add_argument(
-        "--count", type=int, default=10,
+        "--count",
+        type=int,
+        default=10,
         help="number of fictional records to write (default: 10)",
     )
     parser.add_argument(
-        "--interval", type=int, default=1,
+        "--interval",
+        type=int,
+        default=1,
         help="seconds between generated sample timestamps (default: 1; no waiting occurs)",
     )
     parser.add_argument(
-        "--seed", type=int, default=None,
+        "--seed",
+        type=int,
+        default=None,
         help="optional random seed for repeatable measurement values",
     )
     parser.add_argument(
-        "--output", type=Path, default=DEFAULT_OUTPUT,
+        "--output",
+        type=Path,
+        default=DEFAULT_OUTPUT,
         help="CSV output path; relative paths are resolved from the repository root",
     )
     args = parser.parse_args()
@@ -88,7 +100,7 @@ def main() -> int:
                 build_reading(sample_index, start_time, rng, args.interval)
             )
 
-    print("RPP-1 synthetic sensor-data example completed.")
+    print("RPP-1A synthetic sensor-data example completed.")
     print("IMPORTANT: all records are fictional and labeled SIMULATED.")
     print(f"Records written: {args.count}")
     print(f"Output file: {output_path}")
